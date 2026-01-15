@@ -42,7 +42,7 @@ void loop() {
 
   delay(10);
 }
-
+// stabalising the signal here Irti - 
 int readPot(int pin) {
   int reading;
 
